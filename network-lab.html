@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" style="--accent:#79e0b0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Personal virtual networking and traffic analysis lab.">
+  <title>Network Security Lab — Abdellah Mouak</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="main.js"></script>
+</head>
+<body class="section-page project-detail-page">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="wordmark" href="index.html" aria-label="Abdellah Mouak, home">AM<span>.</span></a><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="education.html">Education</a>
+<a href="projects.html" aria-current="page" class="current">Projects</a>
+<a href="mobility.html">Mobility</a>
+<a href="csr.html">CSR</a>
+<a href="career.html">Career &amp; Contact</a></nav></div></header>
+  
+  <main id="content" class="page-main">
+    <a class="back-link" href="projects.html">[ Back to projects ]</a>
+    <header class="page-title detail-heading"><h1>Network Security Lab</h1><p class="hero-school">Personal project · October 2026 – present · In progress</p></header>
+    <figure class="detail-illustration lab-illustration"><img src="assets/artist-consoles.png" alt="Pixel-art computer consoles designed by aimen23b and published by Foozle"><figcaption>Retro sci-fi console artwork by aimen23b / Foozle (CC0).</figcaption></figure>
+    <div class="reading-flow detail-flow">
+      <article class="entry"><h2>About the project</h2><p>I am building a virtual network laboratory to understand how network protocols behave in practice, investigate traffic, and develop a foundation for cybersecurity analysis.</p><div class="project-actions"><a class="project-link" href="https://github.com/Abro1997/network-security-lab" target="_blank" rel="noopener noreferrer">[ GitHub repository ]</a></div><p class="repo-note">Documentation and implementation are in progress.</p></article>
+      <article class="entry"><h2>Lab topology</h2>
+        <div class="lab-topology" role="img" aria-label="Linux client connected to a Linux router, connected to a Linux web server on a separate subnet">
+          <div class="topo-node"><span class="topo-icon" aria-hidden="true">▣</span><span>Client</span><small>LAN A</small></div><i aria-hidden="true"></i>
+          <div class="topo-node"><span class="topo-icon" aria-hidden="true">⊞</span><span>Router</span><small>2 interfaces</small></div><i aria-hidden="true"></i>
+          <div class="topo-node"><span class="topo-icon" aria-hidden="true">▤</span><span>Web server</span><small>LAN B</small></div>
+        </div>
+        <p>Three Linux virtual machines form two subnets linked by a router. I configured static routes and verified communication between the client and a web server.</p>
+      </article>
+      <article class="entry"><h2>Progress so far</h2><ul class="project-detail-list"><li>Configured virtual networks and tested connectivity across routed subnets.</li><li>Captured and examined ARP, ICMP and TCP traffic with Wireshark.</li><li>Investigated TCP connection establishment and retransmissions.</li><li>Started a Python analyzer to read packet captures and count network protocols.</li></ul></article>
+      <article class="entry"><h2>Packet analysis</h2><p>Wireshark is used to inspect packet headers and understand how communication between devices works.</p>
+        <figure class="capture-figure"><a href="assets/wireshark-reference.png" target="_blank" rel="noopener noreferrer" aria-label="View full-size Wireshark reference screenshot"><img src="assets/wireshark-reference.png" width="1722" height="752" alt="Wireshark showing a packet capture of DNS and ICMP traffic, with an ICMP packet selected" loading="lazy"></a><figcaption>Wireshark reference example: ICMP echo requests and replies. Not a capture from my lab. <a href="https://commons.wikimedia.org/wiki/File:Screenshots_of_the_Wireshark_interface,_showing_captured_packets_data_-_ICMP.png" target="_blank" rel="noopener noreferrer">Image by Oluwatobi TJ (CC0)</a>.</figcaption></figure>
+      </article>
+      <article class="entry"><h2>Next steps</h2><p>Extend the analyzer, investigate controlled network faults and document the experiments and findings.</p></article>
+      <p class="project-tools">VirtualBox · Ubuntu · Wireshark · Python · Git</p>
+    </div>
+  </main>
+  <footer class="site-footer"><span>Abdellah Mouak · ePortfolio</span><a class="art-credit-link" href="art-credits.html">Artwork credits</a></footer>
+</body>
+</html>
